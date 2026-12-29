@@ -1,0 +1,81 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:2:1-18:12
+INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:2:1-18:12
+INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:2:1-18:12
+INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:2:1-18:12
+	package
+		INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:3:5-67
+	android:name
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:3:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:4:5-79
+	android:name
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:4:22-76
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:5:5-81
+	android:name
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:5:22-78
+application
+ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:6:5-17:19
+INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:6:5-17:19
+	android:extractNativeLibs
+		INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml
+	android:supportsRtl
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:7:37-63
+	android:label
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:6:18-50
+	android:icon
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:6:51-87
+	android:allowBackup
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:7:9-36
+	android:theme
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:6:88-119
+	android:usesCleartextTraffic
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:7:64-100
+activity#com.example.sudoku.MainActivity
+ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:8:9-13:20
+	android:exported
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:8:48-71
+	android:name
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:8:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:9:13-12:29
+action#android.intent.action.MAIN
+ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:10:17-69
+	android:name
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:10:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:11:17-77
+	android:name
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:11:27-74
+activity#com.example.sudoku.GameActivity
+ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:14:9-75
+	android:exported
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:14:48-72
+	android:name
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:14:19-47
+service#com.example.sudoku.DailyUpdateService
+ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:15:9-16:39
+	android:exported
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:16:13-36
+	android:permission
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:15:53-109
+	android:name
+		ADDED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:15:18-52
+uses-sdk
+INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml
+INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml

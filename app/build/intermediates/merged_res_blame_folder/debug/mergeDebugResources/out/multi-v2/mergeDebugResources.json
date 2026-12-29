@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.sudoku.app-debug-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/res/values/styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "9",
+                        "endColumns": "12",
+                        "endOffsets": "529"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "10",
+                        "endColumns": "12",
+                        "endOffsets": "568"
+                    }
+                }
+            ]
+        }
+    ]
+}

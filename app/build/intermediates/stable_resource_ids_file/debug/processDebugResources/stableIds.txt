@@ -1,0 +1,4 @@
+com.example.sudoku:style/AppTheme = 0x7f020000
+com.example.sudoku:drawable/sudoku_icon = 0x7f010002
+com.example.sudoku:drawable/neri_mascot = 0x7f010001
+com.example.sudoku:drawable/neri_icon = 0x7f010000

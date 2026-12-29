@@ -1,0 +1,71 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.sudoku"
+4    android:versionCode="7"
+5    android:versionName="7.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:3:5-67
+11-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:3:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:4:5-79
+12-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:4:22-76
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:5:5-81
+13-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:5:22-78
+14
+15    <application
+15-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:6:5-17:19
+16        android:allowBackup="false"
+16-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:7:9-36
+17        android:debuggable="true"
+18        android:extractNativeLibs="false"
+19        android:icon="@drawable/neri_mascot"
+19-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:6:51-87
+20        android:label="Neri Information"
+20-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:6:18-50
+21        android:supportsRtl="true"
+21-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:7:37-63
+22        android:theme="@style/AppTheme"
+22-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:6:88-119
+23        android:usesCleartextTraffic="false" >
+23-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:7:64-100
+24        <activity
+24-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:8:9-13:20
+25            android:name="com.example.sudoku.MainActivity"
+25-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:8:19-47
+26            android:exported="true" >
+26-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:8:48-71
+27            <intent-filter>
+27-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:9:13-12:29
+28                <action android:name="android.intent.action.MAIN" />
+28-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:10:17-69
+28-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:10:25-66
+29
+30                <category android:name="android.intent.category.LAUNCHER" />
+30-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:11:17-77
+30-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:11:27-74
+31            </intent-filter>
+32        </activity>
+33        <activity
+33-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:14:9-75
+34            android:name="com.example.sudoku.GameActivity"
+34-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:14:19-47
+35            android:exported="false" />
+35-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:14:48-72
+36
+37        <service
+37-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:15:9-16:39
+38            android:name="com.example.sudoku.DailyUpdateService"
+38-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:15:18-52
+39            android:exported="true"
+39-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:16:13-36
+40            android:permission="android.permission.BIND_JOB_SERVICE" />
+40-->/Users/fontumimbp13/Downloads/BASE /SudokuAndroid/app/src/main/AndroidManifest.xml:15:53-109
+41    </application>
+42
+43</manifest>

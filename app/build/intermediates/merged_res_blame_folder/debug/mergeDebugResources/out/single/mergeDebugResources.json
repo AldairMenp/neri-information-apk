@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.sudoku.app-debug-4:/drawable-nodpi_neri_mascot.png.flat",
+        "source": "com.example.sudoku.app-main-6:/drawable-nodpi/neri_mascot.png"
+    },
+    {
+        "merged": "com.example.sudoku.app-debug-4:/drawable_neri_icon.xml.flat",
+        "source": "com.example.sudoku.app-main-6:/drawable/neri_icon.xml"
+    },
+    {
+        "merged": "com.example.sudoku.app-debug-4:/drawable_sudoku_icon.xml.flat",
+        "source": "com.example.sudoku.app-main-6:/drawable/sudoku_icon.xml"
+    }
+]
